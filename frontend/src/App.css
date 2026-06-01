@@ -1853,3 +1853,64 @@ body.dark-mode .ps-row-unread:hover {
 
 
 
+
+/* =========================
+   RESPONSIVE MOBILE
+   ========================= */
+
+@media (max-width: 768px) {
+  /* Site Public Section Hero */
+  .ps-landing .ps-landing-section:first-of-type {
+    grid-template-columns: 1fr !important;
+    text-align: center;
+    gap: 1.5rem;
+  }
+
+  .ps-landing-hero {
+    text-align: center;
+    padding: 1.5rem 1rem;
+  }
+
+  .ps-landing-sun {
+    margin: 0 auto 1rem;
+  }
+
+  .ps-landing-hero h1 {
+    font-size: 1.4rem !important;
+  }
+
+  /* Cartes de services et navigation */
+  .ps-public-nav {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  .ps-landing-cards {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* Page de connexion */
+  .ps-login {
+    grid-template-columns: 1fr !important;
+  }
+
+  .ps-login-intro {
+    text-align: center;
+  }
+
+  /* Navigation Header */
+  .ps-header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .ps-header-actions {
+    justify-content: center;
+    width: 100%;
+  }
+
+  /* Ajustement des formulaires Mobile */
+  .ps-wrap {
+    padding: 1rem 1rem 2rem;
+  }
+}
