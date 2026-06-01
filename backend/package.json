@@ -1,0 +1,22 @@
+{
+  "name": "peak-sun-energy-backend",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "npx kill-port 5678 && node --dns-result-order=ipv4first server.js",
+    "dev": "npx kill-port 5678 && npx nodemon --dns-result-order=ipv4first server.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@supabase/supabase-js": "^2.101.1",
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "express-rate-limit": "^8.3.2",
+    "google-auth-library": "^10.6.2",
+    "jsonwebtoken": "^9.0.3",
+    "nodemailer": "^8.0.4",
+    "puppeteer": "^19.0.0",
+    "puppeteer-screen-recorder": "^3.0.6"
+  }
+}
